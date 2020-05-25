@@ -1,4 +1,5 @@
-<br><br>
+<br>
+
 * **[Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)**
 * **[Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)**
 * ### [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
